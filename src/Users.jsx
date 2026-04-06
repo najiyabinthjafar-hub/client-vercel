@@ -7,7 +7,7 @@ function Users() {
 const [users, setUsers] = useState([]);
 
 useEffect(() => {
-  axios.get("https://server-render-cwfj.onrender.com/")
+  axios.get("https://server-render-cwfj.onrender.com/users")
   .then((result) => setUsers(result.data))
   .catch((err) => console.log(err));
 }, []);
